@@ -1,0 +1,16 @@
+{
+  "name": "mua-union-oauth",
+  "version": "1.0.0",
+  "title": "MUA 联合认证登录",
+  "description": "使用 MUA Union OAuth 2.0 联合认证登录方块次元皮肤站",
+  "author": "NJIT MCL",
+  "namespace": "MuaUnionOauth",
+  "require": {
+    "blessing-skin-server": "^6.0.0"
+  },
+  "enchants": {
+    "providers": [
+      "Providers\\Oauth"
+    ]
+  }
+}
